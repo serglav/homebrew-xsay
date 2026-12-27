@@ -1,6 +1,6 @@
 # homebrew-xsay
 
-Homebrew tap for [xsay](https://github.com/serglav/xsay) **v3.5.1** — project-aware macOS TTS CLI with voice profiles, inline sound effects, and AI agent integration.
+Homebrew tap for [xsay](https://github.com/serglav/xsay) **v3.6.0** — project-aware macOS TTS CLI with voice profiles, inline sound effects, and AI agent integration.
 
 ## Install
 

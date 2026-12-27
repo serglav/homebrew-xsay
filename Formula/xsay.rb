@@ -1,8 +1,8 @@
 class Xsay < Formula
   desc "Project-aware macOS TTS CLI with voice profiles and inline sound effects"
   homepage "https://github.com/serglav/xsay"
-  url "https://github.com/serglav/xsay/archive/refs/tags/v3.5.1.tar.gz"
-  sha256 "09bbe37f3cca7c1f4f7986234fc00c21054238168eaf04fa5409c0489b3b0655"
+  url "https://github.com/serglav/xsay/archive/refs/tags/v3.6.0.tar.gz"
+  sha256 "a852e9b3d27698e7b0a7ca095bb39a8b286d043a322ca5be44754b4fbf8acb9a"
   license "MIT"
   head "https://github.com/serglav/xsay.git", branch: "main"
 
@@ -38,6 +38,6 @@ class Xsay < Formula
 
   test do
     assert_match "xsay v", shell_output("#{bin}/xsay --help")
-    assert_match "3.5.1", shell_output("#{bin}/xsay --version")
+    assert_match "3.6.0", shell_output("#{bin}/xsay --version")
   end
 end
