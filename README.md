@@ -21,40 +21,21 @@ brew install xsay
 brew upgrade xsay
 ```
 
-## Quick Start
+## Quick start
 
 ```bash
-xsay "Hello world"                    # speak with system voice
-xsay "{ping} Task complete {hero}"    # sound effects + speech
-xsay zoe: "Different voice"           # switch voice profile
-xsay evan++: "Faster"                 # speed boost (+20 wpm)
-xsay -k                               # kill all speech instantly
+xsay "The tests passed. The build is ready."
+xsay --help
+xsay --list-voices
 ```
 
-## AI Agent Commands
+Omit the prefix for everyday speech. Punctuation handles most pauses. Use a voice flag only when you want another speaker. Run `xsay --context` for agent guidance or `xsay --afk` for updates while away.
 
-| Command | Purpose |
-|---------|---------|
-| `xsay --context` | AI quick reference — usage, voices, pause rules, sounds |
-| `xsay --afk` | Autonomous session protocol — self-contained, agent reads once |
-| `xsay -k` / `--kill` | Kill switch — stops all speech + cleans up |
+## Maintaining this tap
 
-## Flags
+The formula installs the archive named in `Formula/xsay.rb`. Match its version, checksum and test to the published release. Check the installed command with `xsay --version`. Changes in the source checkout reach Homebrew users only after a release and formula update.
 
-| Flag | Action |
-|------|--------|
-| `-v NAME` | Select voice profile by section name |
-| `-l` | List all profiles with voice/rate/vol/pitch/flags |
-| `--sounds [name]` | List sound effects or preview one by name |
-| `--update` | Sync built-in profiles from master config |
-| `--config` | Show paths, architecture, config status |
-| `--context` | AI-focused quick reference (dynamic voices + sounds) |
-| `--afk` | Autonomous session protocol for AI agents |
-| `-k`, `--kill` | Kill consumer + child processes, clean up FIFO |
-| `--version` | Print version |
-| `-h`, `--help` | Human-readable help |
-| `flag:` | Shorthand — matches `flag=` key in profiles (e.g., `narrate:` -> zoe) |
-| `name+:` | Speed modifier — +10 wpm per `+` (max `+++`) |
+Keep local `.xsay` settings and `loom/xsay/` speech logs private.
 
 ## Uninstall
 

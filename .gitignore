@@ -1,2 +1,6 @@
 .DS_Store
 ._*
+
+# Local voice settings and speech logs
+/.xsay
+/loom/xsay/

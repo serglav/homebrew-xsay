@@ -24,17 +24,15 @@ class Xsay < Formula
 
   def caveats
     <<~EOS
-      For best results, download an enhanced voice:
-        System Settings > Accessibility > Spoken Content > System Voice > Manage Voices
-
-      Recommended: "Evan (Enhanced)" (default) or any Enhanced/Premium voice
+      For everyday speech, omit the voice prefix.
+      Preview optional voices in System Settings > Accessibility > Read & Speak.
 
       Quick start:
         xsay "Hello world"
-        xsay "{ping} Sound effects work {hero}"
+        xsay "The tests passed. The build is ready."
         xsay --help
 
-      AI Integration: see #{homepage}#ai-integration
+      AI Integration: see #{homepage}#ai-agent-integration
     EOS
   end
 
